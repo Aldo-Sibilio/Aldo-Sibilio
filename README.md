@@ -9,10 +9,14 @@ Sviluppatore web in formazione, specializzato in sviluppo frontend, con conoscen
 ## 🛠️ Competenze tecniche
 
 **Frontend**
+- HTML 5
+- CSS
+- Javascript
 - React, Vite
 - Bootstrap
 - Gestione dello stato e hook (useState, useEffect, useContext)
 - React Router
+
 
 **Backend (base)**
 - Node.js, Express
