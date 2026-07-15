@@ -1,31 +1,43 @@
-# 🧠🚀 Biografia Ufficiale (più o meno)
+# Aldo Sibilio
 
-Ciao, sono una persona **estremamente umile** che nella vita fa cose semplici, tipo:
+**Frontend Developer** | React · Vite · Bootstrap
 
-## 🎶 Musica
-Produco musica.  
-Non perché sia facile, ma perché **il silenzio mi teme**.
+Sviluppatore web in formazione, specializzato in sviluppo frontend, con conoscenze di base full-stack. Percorso di formazione completato presso **Boolean** (bootcamp di sviluppo web).
 
-## 🍕 Cibo (argomento serio)
-Amo la **pizza** in tutte le sue forme: tonda, a portafoglio, fredda il giorno dopo.  
-Odio il **sushi**, perché mangiare riso crudo con le bacchette è una prova di pazienza che non ho superato.
+---
 
-## 🐶 Vita sentimentale
-Amo i **cani**, soprattutto il mio, che si chiama **Fox**.  
-Fox non produce musica, non mangia sushi e **non giudica**, quindi è meglio del 90% degli esseri umani.
+## 🛠️ Competenze tecniche
 
-## 🚀 Carriera
-Nel tempo libero lavoro come **CEO della NASA**.  
-Gestisco razzi, satelliti e riunioni inutili.  
-La parte più difficile? Spiegare agli alieni che la pizza è meglio del sushi.
+**Frontend**
+- React, Vite
+- Bootstrap
+- Gestione dello stato e hook (useState, useEffect, useContext)
+- React Router
 
-## 🧩 Conclusione
-In sintesi:
-- Produco musica  
-- Mangio pizza  
-- Accarezzo cani  
-- Dirigo lo spazio  
-- Evito il sushi  
-- Obbedisco a Fox  
+**Backend (base)**
+- Node.js, Express
+- MySQL
+- Progettazione database
 
-Se non è una biografia di successo questa, **non so cosa lo sia**.
+**Strumenti**
+- Git / GitHub (branching, pull request, gestione dei conflitti)
+- VS Code
+
+---
+
+## 🚀 Progetto in evidenza
+
+**Prometheus Labs** — applicazione e-commerce sviluppata in team durante il bootcamp Boolean.
+Stack: React, Vite, Bootstrap (frontend) · Express, MySQL (backend)
+
+Principali contributi:
+- Sviluppo di componenti UI (popup newsletter, pagina di conferma ordine, chatbot)
+- Implementazione della validazione lato checkout
+- Integrazione dell'invio email tramite Nodemailer
+- Fix e ottimizzazioni su immagini e database
+
+---
+
+## 📫 Contatti
+
+Aperto a opportunità lavorative come sviluppatore frontend / junior developer.
